@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "home": "Home",
+    "news": "News",
+    "leagues": "Competitions",
+    "fixtures": "Fixtures",
+    "live": "Live"
+  },
+  "home": {
+    "hero_title": "FootballCo",
+    "hero_sub": "Live scores, standings & football news worldwide",
+    "live_matches": "Live Matches",
+    "today_matches": "Today's Matches",
+    "no_live": "No live matches at the moment",
+    "no_today": "No matches scheduled for today",
+    "demo_title": "Demo Mode",
+    "demo_desc": "API key not configured. Showing sample data."
+  },
+  "status": {
+    "NS": "Not Started",
+    "1H": "First Half",
+    "HT": "Half Time",
+    "2H": "Second Half",
+    "ET": "Extra Time",
+    "P": "Penalty",
+    "FT": "Full Time",
+    "AET": "After Extra Time",
+    "PEN": "After Penalties",
+    "PST": "Postponed",
+    "CANC": "Cancelled",
+    "SUSP": "Suspended",
+    "TBD": "To Be Defined",
+    "LIVE": "Live"
+  },
+  "match": {
+    "events": "Match Events",
+    "stats": "Match Statistics",
+    "lineups": "Lineups",
+    "winner": "Winner",
+    "referee": "Referee",
+    "venue": "Venue",
+    "halftime": "Half Time",
+    "penalty": "Penalties",
+    "no_events": "No events recorded",
+    "no_stats": "No statistics available",
+    "no_lineups": "Lineups not announced yet",
+    "back": "Back",
+    "goal": "Goal",
+    "yellow_card": "Yellow Card",
+    "red_card": "Red Card",
+    "substitution": "Substitution",
+    "var": "VAR",
+    "assist": "Assist",
+    "own_goal": "Own Goal",
+    "penalty_goal": "Penalty"
+  },
+  "leagues": {
+    "title": "Competitions",
+    "subtitle": "Leagues & International Cups",
+    "standings": "Standings",
+    "knockout": "Knockout Stage",
+    "featured": "Top Leagues",
+    "table_headers": {
+      "rank": "#",
+      "team": "Team",
+      "played": "P",
+      "won": "W",
+      "draw": "D",
+      "lost": "L",
+      "gf": "GF",
+      "ga": "GA",
+      "gd": "GD",
+      "form": "Form",
+      "points": "Pts"
+    },
+    "round16": "Round of 16",
+    "quarter": "Quarter-finals",
+    "semi": "Semi-finals",
+    "final": "Final"
+  },
+  "fixtures": {
+    "title": "Fixtures & Results",
+    "subtitle": "Full match schedule",
+    "no_fixtures": "No fixtures found",
+    "filter_all": "All",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "tomorrow": "Tomorrow"
+  },
+  "news": {
+    "title": "Football News",
+    "subtitle": "Latest from the world of football",
+    "read_more": "Read More",
+    "minutes_ago": "minutes ago",
+    "hours_ago": "hours ago",
+    "days_ago": "days ago"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error fetching data",
+    "refresh": "Refresh",
+    "last_update": "Last updated",
+    "matches": "matches",
+    "search_placeholder": "Search team or league..."
+  }
+}
